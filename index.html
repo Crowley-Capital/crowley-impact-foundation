@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Crowley Impact Foundation</title>
+<meta name="claude:search" content="Website for an Austin nonprofit foundation focused on education and opportunity, family stability and food security. Visitors watch event videos, read about programs and partners, and donate through a giving form. Navy, ivory and gold design with a seal logo, in the style of a simple charity home page.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: warm, plain, proud of the community; short lines like a good charity home page.
+   IDEA: an engraved invitation card, navy and gold, opened onto real moments.
+   PICTURE: the founders' photo in the hero, then a wall of event videos.
+   COLOUR and TYPE: navy ground, ivory pages, gold accent; Cormorant Garamond titles, Inter body.
+   LAYOUT: one long scroll, nav to footer, Donate always one tap away. */
+:root{color-scheme:light dark;--navy:#0B1F35;--navy2:#07162A;--ivory:light-dark(#F7F2E8,#0E1A2B);--page:light-dark(#FFFFFF,#0A1524);--ink:light-dark(#0F2236,#F3EEE4);--soft:light-dark(#4A5A6C,#B9C2CE);--gold:#C8A96A;--goldink:light-dark(#7E6029,#D9BE85);--line:light-dark(#E2D8C5,#24344A)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--page);color:var(--ink);font:16px/1.6 Inter,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Cormorant Garamond",Garamond,serif;font-weight:600;line-height:1.08;text-wrap:balance;margin:0 0 .4em}
+h2{font-size:clamp(32px,4.4vw,46px)}h3{font-size:24px}
+p{margin:0 0 1em;max-width:64ch}
+a{color:inherit}
+.band{padding:clamp(48px,6vw,88px) max(5vw,16px)}.in{max-width:1180px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 22px;border-radius:999px;font-weight:600;text-decoration:none;border:1.5px solid var(--gold);transition:background .2s}
+.gold{background:var(--gold);color:#0B1F35}.gold:hover{background:#D9BE85}
+.ghost{color:inherit}.ghost:hover{background:rgba(200,169,106,.15)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+html{scroll-padding-top:76px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:5;background:var(--navy2);color:#F5F0E6;border-bottom:1px solid rgba(200,169,106,.3)}
+.nav .in{display:flex;align-items:center;gap:20px;padding:10px max(5vw,16px);max-width:none}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:"Cormorant Garamond",serif;font-size:21px;font-weight:600;margin-right:auto}
+.brand img{width:40px;height:40px}
+.links{display:flex;gap:22px;flex-wrap:wrap}.links a{text-decoration:none;font-size:15px;opacity:.9}.links a:hover{color:var(--gold)}
+@media(max-width:760px){.links{display:none}.brand span{font-size:18px}}
+</style>
+<header class="nav"><div class="in">
+  <a class="brand" href="#top"><img src="seal.webp" alt="Crowley Impact Foundation seal"><span>Crowley Impact Foundation</span></a>
+  <nav class="links" aria-label="Main"><a href="#about">About</a><a href="#work">Our work</a><a href="#programs">Programs</a><a href="#partners">Partners</a><a href="#involved">Get involved</a><a href="#volunteer">Volunteer</a></nav>
+  <a class="btn gold" href="https://www.zeffy.com/en-US/donation-form/donate-to-change-lives-31676">Donate</a>
+</div></header>
+
+<style>
+.hero{background:var(--navy);color:#F5F0E6;padding:clamp(40px,6vw,84px) max(5vw,16px)}
+.hero .in{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center}
+.hero h1{font-size:clamp(40px,5.6vw,64px);color:#FFF}
+.hero p{font-size:18px;color:#D9DEE6}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.photo{position:relative;border-radius:20px;overflow:hidden;aspect-ratio:3/2;box-shadow:0 30px 60px rgba(0,0,0,.35);border:1px solid rgba(200,169,106,.5)}
+.photo img{width:100%;height:100%;object-fit:cover;display:block}
+.photo figcaption{position:absolute;left:14px;bottom:14px;background:rgba(7,22,42,.8);padding:6px 12px;border-radius:999px;font-size:13px}
+.facts{display:flex;gap:28px;flex-wrap:wrap;margin-top:30px;padding-top:22px;border-top:1px solid rgba(200,169,106,.35);font-size:14px;color:#C9D0DA}
+.facts b{display:block;font-family:"Cormorant Garamond",serif;font-size:24px;color:var(--gold);font-weight:600}
+@media(max-width:760px){.hero .in{grid-template-columns:1fr}}
+</style>
+<main id="home">
+<section class="hero" id="top"><div class="in">
+  <div>
+    <h1>Opening doors for the leaders of tomorrow.</h1>
+    <p>Crowley Impact Foundation helps young people and families in Austin find their footing through education and opportunity, family stability, and food security.</p>
+    <p>The leader you are creates the leaders of tomorrow.</p>
+    <div class="cta"><a class="btn gold" href="https://www.zeffy.com/en-US/donation-form/donate-to-change-lives-31676">Give today</a><a class="btn ghost" href="#work">See our work</a></div>
+    <div class="facts"><div><b>Austin, Texas</b>Where we serve</div><div><b>3 priorities</b>Education, families, food</div><div><b>501(c)(3)</b>EIN 43-3009474</div></div>
+  </div>
+  <figure class="photo" style="margin:0"><img src="hangar-stage.jpg" alt="Jake Crowley speaking to guests at HANGAR in Austin"><figcaption>HANGAR, Austin, July 2026</figcaption></figure>
+</div></section>
+
+<style>
+.vids{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:28px}
+.vid{border-radius:16px;overflow:hidden;background:var(--navy);color:#F5F0E6;border:1px solid var(--line)}
+.vid video{width:100%;aspect-ratio:16/9;display:block;background:#000}
+.ph{aspect-ratio:16/9;display:grid;place-items:center;background:linear-gradient(135deg,#0B1F35,#16304F);position:relative}
+.ph::after{content:"";width:58px;height:58px;border-radius:50%;border:2px solid var(--gold);background:radial-gradient(circle,transparent 55%,rgba(200,169,106,.15) 56%)}
+.vid .cap{padding:12px 16px;font-size:15px}.vid .cap small{display:block;color:#B9C2CE;font-size:13px}
+.note{font-size:13px;color:var(--soft);margin-top:12px}
+@media(max-width:700px){.vids{grid-template-columns:1fr}}
+</style>
+<style>
+.about{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.about img{width:100%;border-radius:18px;display:block;border:1px solid var(--line)}
+.who{display:grid;gap:18px;margin-top:18px}.who h3{margin:0 0 4px}.who p{color:var(--soft);margin:0}
+@media(max-width:760px){.about{grid-template-columns:1fr}}
+</style>
+<section class="band" id="about"><div class="in about">
+  <img src="team.jpg" alt="Cristy Sim and Jake Crowley">
+  <div>
+    <h2>About us</h2>
+    <p>Crowley Impact Foundation is an Austin nonprofit, the philanthropic arm of Crowley Capital. We open doors for young people and families by connecting them with the people, skills and support that change what is possible.</p>
+    <div class="who">
+      <div><h3>Cristy Sim</h3><p>Co-founder and Chief Executive Officer. Cristy leads the Foundation's programs, partnerships and community work, and founded Cristy Sims Nutrition.</p></div>
+      <div><h3>Jake Crowley</h3><p>Co-founder and Director. Jake is Managing Partner of Crowley Capital. He serves on the Young Professional Board of Mariners Inn and has mentored adolescents at House of Providence.</p></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="band" id="work" style="background:var(--ivory)"><div class="in">
+  <h2>Where it started: in the room</h2>
+  <p>Our community work began at Crowley Capital's Austin gatherings, where business leaders came together in support of nonprofits doing the work every day. The Foundation carries that forward.</p>
+  <div class="vids" id="vids"></div>
+  <p class="note" id="vidnote"></p>
+</div></section>
+
+<style>
+.pill{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:26px}
+.card{background:var(--page);border:1px solid var(--line);border-radius:16px;padding:24px}
+.card .k{display:block;width:34px;height:34px;border-radius:50%;background:var(--gold);margin-bottom:14px}
+.card p{color:var(--soft);margin:0}
+@media(max-width:820px){.pill{grid-template-columns:1fr}}
+</style>
+<section class="band"><div class="in">
+  <h2>Where your gift goes</h2>
+  <p>Crowley Capital covers our core operating costs, so donations go to programs in the community.</p>
+  <div class="pill">
+    <div class="card"><span class="k"></span><h3>Education &amp; Opportunity</h3><p>Career pathways, financial literacy and leadership for Austin high school students.</p></div>
+    <div class="card"><span class="k"></span><h3>Families &amp; Stability</h3><p>Helping families new to Austin, and those already here, find their footing and the right people.</p></div>
+    <div class="card"><span class="k"></span><h3>Food Security</h3><p>Moving surplus food from Austin restaurants to the families and shelters who need it.</p></div>
+  </div>
+</div></section>
+
+<style>
+.prog{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:26px}
+.prog .card h3{margin-bottom:.3em}.tag{display:inline-block;font-size:13px;color:var(--goldink);font-weight:600;margin-bottom:8px}
+@media(max-width:720px){.prog{grid-template-columns:1fr}}
+</style>
+<section class="band" id="programs" style="background:var(--ivory)"><div class="in">
+  <h2>Programs</h2>
+  <div class="prog">
+    <div class="card"><span class="tag">Launching 2027</span><h3>Opening Doors</h3><p>A seminar series with Austin-area high schools on career pathways, practical financial literacy, and leadership and communication.</p></div>
+    <div class="card"><span class="tag">Launching 2027</span><h3>In the Room</h3><p>Small-group conversations where students sit with working professionals and ask what they really want to know.</p></div>
+    <div class="card"><span class="tag">In development</span><h3>The Circle</h3><p>A welcome to Austin for newcomers and working families: the people, places and skills to plug in fast.</p></div>
+    <div class="card"><span class="tag">In development</span><h3>Food redistribution</h3><p>Partnering with Austin restaurants and the food bank network to get surplus food where it does the most good.</p></div>
+  </div>
+</div></section>
+
+<style>
+.logos{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:26px}
+.logo{min-height:96px;display:flex;flex-direction:column;justify-content:center;gap:6px;padding:14px;border:1px solid var(--line);border-radius:14px;font-family:"Cormorant Garamond",serif;font-size:20px;font-weight:600;text-decoration:none;background:var(--page)}
+.logo:hover{border-color:var(--gold)}.logo small{font-family:Inter,sans-serif;font-size:13px;font-weight:400;color:var(--soft);line-height:1.45}
+@media(max-width:820px){.logos{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="band" id="partners"><div class="in">
+  <h2>Nonprofits we've stood alongside</h2>
+  <p>Through Crowley Capital's events in 2026, we have worked alongside organizations that serve Austin families every day.</p>
+  <div class="logos" id="logos"></div>
+  <p class="note" id="partnote"></p>
+  <p style="margin-top:18px"><a class="btn ghost" href="#partner">Become a partner</a></p>
+</div></section>
+
+<style>
+.join{background:var(--navy);color:#F5F0E6}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:26px}
+.jc{border:1px solid rgba(200,169,106,.45);border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:10px}
+.jc p{color:#C9D0DA;margin:0;flex:1}.jc h3{color:#FFF;margin:0}
+.join h2{color:#FFF}
+@media(max-width:820px){.three{grid-template-columns:1fr}}
+</style>
+<section class="band join" id="involved"><div class="in">
+  <h2>Get involved</h2>
+  <div class="three">
+    <div class="jc"><h3>Donate</h3><p>Give once or monthly. Gifts are tax-deductible as allowed by law, and donor-advised fund grants are welcome.</p><a class="btn gold" href="https://www.zeffy.com/en-US/donation-form/donate-to-change-lives-31676">Give today</a></div>
+    <div class="jc"><h3>Volunteer</h3><p>Mentor a student, help with food delivery, or support an event. We'll match you to a role within 48 hours.</p><a class="btn ghost" href="#volunteer">Sign up to volunteer</a></div>
+    <div class="jc"><h3>Partner with us</h3><p>Host a session, sponsor an event, or bring your team. Businesses and foundations get a clear, specific way to help.</p><a class="btn ghost" href="#partner">Become a partner</a></div>
+  </div>
+</div></section>
+
+<style>
+.daf{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:start}
+dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:8px 18px}dt{color:var(--soft)}dd{margin:0;font-weight:600}
+@media(max-width:720px){.daf{grid-template-columns:1fr}}
+</style>
+<section class="band" style="background:var(--ivory)"><div class="in daf">
+  <div><h2>Give through your donor-advised fund</h2><p>Recommend a grant from Fidelity Charitable, DAFgiving360, Vanguard Charitable or any DAF sponsor using the details here.</p></div>
+  <dl><dt>Legal name</dt><dd>Crowley Impact Foundation</dd><dt>EIN</dt><dd>43-3009474</dd><dt>Status</dt><dd>501(c)(3) nonprofit</dd><dt>Questions</dt><dd>crowleysimfoundation@gmail.com</dd></dl>
+</div></section>
+
+<style>
+details{border-bottom:1px solid var(--line);padding:16px 0}summary{cursor:pointer;font-weight:600;font-size:17px;min-height:28px}details p{margin:10px 0 0;color:var(--soft)}
+</style>
+<section class="band"><div class="in" style="max-width:820px">
+  <h2>Questions</h2>
+  <details><summary>Who do you serve?</summary><p>Young people and families in Austin and Central Texas, starting with high school students in 2027.</p></details>
+  <details><summary>How is the Foundation funded?</summary><p>Through individual gifts, donor-advised fund grants, foundation and corporate partners. Crowley Capital covers core operating costs.</p></details>
+  <details><summary>Is my gift tax-deductible?</summary><p>Crowley Impact Foundation is a 501(c)(3) nonprofit, EIN 43-3009474. Gifts are deductible as allowed by law.</p></details>
+  <details><summary>How can my company get involved?</summary><p>Sponsor an event, host an In the Room session, or volunteer as a team. Write to us and we'll suggest a fit.</p></details>
+</div></section>
+
+</main>
+
+<style>
+.jp{background:var(--ivory);min-height:70vh}
+.jgrid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,4vw,56px);align-items:start}
+.jf{background:var(--page);border:1px solid var(--line);border-radius:18px;padding:clamp(20px,3vw,32px);display:grid;gap:16px}
+.jf label{display:grid;gap:6px;font-weight:600;font-size:15px}
+.jf input,.jf select,.jf textarea{font:16px Inter,sans-serif;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:var(--page);color:var(--ink);min-height:46px}
+.jf textarea{min-height:110px;resize:vertical}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+fieldset{border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:0}legend{font-weight:600;font-size:15px;padding:0 6px}
+.chk{display:flex!important;flex-direction:row;align-items:center;gap:10px;font-weight:400!important;min-height:36px}.chk input{min-height:auto;width:20px;height:20px}
+.roles{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:2px 16px}
+.jout{border:1px solid var(--gold);border-radius:14px;padding:20px;background:var(--page)}
+.jout pre{white-space:pre-wrap;font:14px/1.5 Inter,sans-serif;background:var(--ivory);padding:12px;border-radius:10px;margin:12px 0 0}
+.jlist{padding-left:18px;color:var(--soft)}.jlist li{margin-bottom:8px}
+@media(max-width:760px){.jgrid,.two,.roles{grid-template-columns:1fr}}
+</style>
+<section class="band jp" id="join" hidden><div class="in">
+  <p><a href="#top">← Back to home</a></p>
+  <div class="jgrid">
+    <div>
+      <h2>Volunteer or partner with us</h2>
+      <p>Tell us how you'd like to help and we'll be in touch within 48 hours with a role that fits.</p>
+      <ul class="jlist">
+        <li>Mentor a student or speak at Opening Doors</li>
+        <li>Help with food pickup and delivery</li>
+        <li>Support an event or In the Room session</li>
+        <li>Bring your company, team or nonprofit as a partner</li>
+      </ul>
+      <p>Prefer email? Write to us at <b>crowleysimfoundation@gmail.com</b>.</p>
+    </div>
+    <div>
+      <form class="jf" id="jf">
+        <label>I'm signing up as<select id="f-type" name="type"><option>Volunteer</option><option>Partner</option></select></label>
+        <div class="two"><label>Full name<input name="name" required autocomplete="name"></label><label>Email<input name="email" type="email" required autocomplete="email"></label></div>
+        <div class="two"><label>Phone<input name="phone" type="tel" autocomplete="tel"></label><label>Company or organization<input name="org" autocomplete="organization"></label></div>
+        <fieldset><legend>Interested in</legend><div class="roles">
+          <label class="chk"><input type="checkbox" name="role" value="Mentoring">Mentoring</label>
+          <label class="chk"><input type="checkbox" name="role" value="Food distribution">Food distribution</label>
+          <label class="chk"><input type="checkbox" name="role" value="Events">Events</label>
+          <label class="chk"><input type="checkbox" name="role" value="Speaking or teaching">Speaking or teaching</label>
+          <label class="chk"><input type="checkbox" name="role" value="Corporate partnership">Corporate partnership</label>
+          <label class="chk"><input type="checkbox" name="role" value="Sponsorship">Sponsorship</label>
+        </div></fieldset>
+        <label>Availability<input name="avail" placeholder="For example, weekday evenings"></label>
+        <label>Message<textarea name="note" placeholder="Anything you'd like us to know"></textarea></label>
+        <button class="btn gold" type="submit" style="cursor:pointer;font:600 16px Inter,sans-serif">Send my sign-up</button>
+      </form>
+      <div class="jout" id="jok" hidden><h3>Thank you. We have your sign-up.</h3><p>A member of our team will be in touch within 48 hours. Watch for an email from crowleysimfoundation@gmail.com.</p><p><a href="#top">Back to home</a></p></div>
+      <div class="jout" id="jout" hidden>
+        <h3>We could not send it automatically</h3>
+        <p>Please send your sign-up to crowleysimfoundation@gmail.com using either button.</p>
+        <div class="cta" style="margin-top:8px"><a class="btn gold" id="jmail" href="#">Open in my email</a><button class="btn ghost" id="jcopy" type="button" style="cursor:pointer;font:600 16px Inter,sans-serif;background:none">Copy sign-up</button></div>
+        <pre id="jtext"></pre>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+
+<style>
+footer{background:var(--navy2);color:#C9D0DA;font-size:14px}
+footer .in{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(2,minmax(0,1fr));gap:28px}
+footer h4{color:#FFF;margin:0 0 8px;font-size:15px}footer a{display:block;text-decoration:none;padding:3px 0}footer a:hover{color:var(--gold)}
+.fine{border-top:1px solid rgba(200,169,106,.25);margin-top:28px;padding-top:16px;font-size:13px}
+@media(max-width:720px){footer .in{grid-template-columns:1fr}}
+</style>
+<footer class="band" id="contact"><div class="in">
+  <div><a class="brand" href="#top" style="color:#F5F0E6"><img src="seal.webp" alt="" style="width:44px;height:44px"><span>Crowley Impact Foundation</span></a><p style="margin-top:12px">Austin, Texas<br>crowleysimfoundation@gmail.com</p></div>
+  <div><h4>Take action</h4><a href="https://www.zeffy.com/en-US/donation-form/donate-to-change-lives-31676">Donate</a><a href="#volunteer">Volunteer</a><a href="#partner">Partner with us</a><a href="#volunteer">Write to us</a></div>
+  <div><h4>Explore</h4><a href="#about">About</a><a href="#work">Our work</a><a href="#programs">Programs</a><a href="#partners">Partners</a></div>
+</div><div class="in fine">Crowley Impact Foundation is a 501(c)(3) nonprofit organization, EIN 43-3009474. © 2026 Crowley Impact Foundation.</div></footer>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+// Add each event video as {title, sub, file} with the file uploaded beside this page (MP4).
+const VIDEOS=[{title:'HANGAR',sub:'July 18, 2026, Austin. Charitable partner: Safe Families for Children',file:'hangar.mp4',poster:'hangar.jpg'},{title:'BUILDING CAPACITY',sub:'August 27, 2026, Austin. Benefiting the Center for Child Protection',file:'capacity.mp4',poster:'capacity.jpg'}];
+// Add each confirmed partner as {name, url}.
+const PARTNERS=[{name:'Safe Families for Children',sub:'Charitable partner, HANGAR, July 2026. Families & Stability'},{name:'Center for Child Protection',sub:'Nonprofit partner, BUILDING CAPACITY, August 2026. Families & Stability'},{name:'Leadership Austin',sub:'Nonprofit partner, Austin series with Texas House, October 2026. Leadership'},{name:'Blessings of Hope Food Bank',sub:'Nonprofit partner, Austin series with Texas House, October 2026. Food Security'}];
+const slots=VIDEOS.length?VIDEOS:[{title:'Opening Doors',sub:'Event video'},{title:'In the Room',sub:'Event video'},{title:'Our mission',sub:'Mission video'}];
+document.getElementById('vids').innerHTML=slots.map(v=>`<div class="vid">${v.file?`<video controls playsinline preload="none" poster="${esc(v.poster||'')}" src="${esc(v.file)}"></video>`:'<div class="ph" aria-hidden="true"></div>'}<div class="cap">${esc(v.title)}<small>${esc(v.sub||'')}</small></div></div>`).join('');
+if(!VIDEOS.length)document.getElementById('vidnote').textContent='Video placeholders: event and mission videos go here.';
+const ps=PARTNERS.length?PARTNERS:[1,2,3,4].map(()=>({name:'Partner'}));
+document.getElementById('logos').innerHTML=ps.map(p=>p.url?`<a class="logo" href="${esc(p.url)}">${esc(p.name)}</a>`:`<div class="logo">${esc(p.name)}<small>${esc(p.sub||'')}</small></div>`).join('');
+const home=document.getElementById('home'),join=document.getElementById('join');
+const route=()=>{const h=location.hash.slice(1);const on=h==='volunteer'||h==='partner';home.hidden=on;join.hidden=!on;if(on){document.getElementById('f-type').value=h==='partner'?'Partner':'Volunteer';scrollTo(0,0)}};
+addEventListener('hashchange',route);route();
+const TO='crowleysimfoundation@gmail.com',f=document.getElementById('jf'),out=document.getElementById('jout');
+let msg='',sub='';
+f.addEventListener('submit',e=>{e.preventDefault();const d=new FormData(f);const roles=d.getAll('role').join(', ')||'Not specified';
+sub=`${d.get('type')} sign-up: ${d.get('name')}`;
+msg=`Name: ${d.get('name')}\nEmail: ${d.get('email')}\nPhone: ${d.get('phone')||'-'}\nOrganization: ${d.get('org')||'-'}\nSigning up as: ${d.get('type')}\nInterests: ${roles}\nAvailability: ${d.get('avail')||'-'}\n\n${d.get('note')||''}`;
+document.getElementById('jmail').href=`mailto:${TO}?subject=${encodeURIComponent(sub)}&body=${encodeURIComponent(msg)}`;
+document.getElementById('jtext').textContent=msg;
+const btn=f.querySelector('button[type=submit]');btn.disabled=true;btn.textContent='Sending...';
+fetch('https://formsubmit.co/ajax/'+TO,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({_subject:sub,_template:'table',_captcha:'false','Signing up as':d.get('type'),Name:d.get('name'),email:d.get('email'),Phone:d.get('phone')||'-',Organization:d.get('org')||'-',Interests:roles,Availability:d.get('avail')||'-',Message:d.get('note')||'-'})})
+.then(r=>r.json()).then(j=>{if(String(j.success)!=='true')throw 0;f.hidden=true;document.getElementById('jok').hidden=false;document.getElementById('jok').scrollIntoView({behavior:'smooth',block:'start'})})
+.catch(()=>{out.hidden=false;out.scrollIntoView({behavior:'smooth',block:'start'})})
+.finally(()=>{btn.disabled=false;btn.textContent='Send my sign-up'})});
+document.getElementById('jcopy').addEventListener('click',async e=>{try{await navigator.clipboard.writeText(`To: ${TO}\nSubject: ${sub}\n\n${msg}`);e.target.textContent='Copied'}catch(_){e.target.textContent='Select the text below to copy'}});
+if(!PARTNERS.length)document.getElementById('partnote').textContent='Partner placeholders: confirmed partner foundations go here.';
+}
+</script>
+</body>
+</html>
