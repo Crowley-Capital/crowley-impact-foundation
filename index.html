@@ -31,6 +31,8 @@ html{scroll-padding-top:76px;scroll-behavior:smooth}
 </style>
 </head>
 <body>
+<a class="skip" href="#top">Skip to main content</a>
+<style>.skip{position:absolute;left:-999px;top:8px;z-index:20;background:var(--gold);color:#0B1F35;padding:10px 16px;border-radius:999px;font-weight:600}.skip:focus{left:16px}</style>
 
 <style>
 .nav{position:sticky;top:0;z-index:5;background:var(--navy2);color:#F5F0E6;border-bottom:1px solid rgba(200,169,106,.3)}
@@ -42,7 +44,7 @@ html{scroll-padding-top:76px;scroll-behavior:smooth}
 </style>
 <header class="nav"><div class="in">
   <a class="brand" href="#top"><img src="seal.webp" alt="Crowley Impact Foundation seal"><span>Crowley Impact Foundation</span></a>
-  <nav class="links" aria-label="Main"><a href="#about">About</a><a href="#work">Our work</a><a href="#programs">Programs</a><a href="#partners">Partners</a><a href="#involved">Get involved</a><a href="#volunteer">Volunteer</a></nav>
+  <nav class="links" aria-label="Main"><a href="#about">About</a><a href="#impact">Our impact</a><a href="#programs">Programs</a><a href="#partners">Partners</a><a href="#involved">Get involved</a><a href="#volunteer">Volunteer</a></nav>
   <a class="btn gold" href="https://www.zeffy.com/en-US/donation-form/donate-to-change-lives-31676">Donate</a>
 </div></header>
 
@@ -65,7 +67,7 @@ html{scroll-padding-top:76px;scroll-behavior:smooth}
     <h1>Opening doors for the leaders of tomorrow.</h1>
     <p>Crowley Impact Foundation helps young people and families in Austin find their footing through education and opportunity, family stability, and food security.</p>
     <p>The leader you are creates the leaders of tomorrow.</p>
-    <div class="cta"><a class="btn gold" href="https://www.zeffy.com/en-US/donation-form/donate-to-change-lives-31676">Give today</a><a class="btn ghost" href="#work">See our work</a></div>
+    <div class="cta"><a class="btn gold" href="https://www.zeffy.com/en-US/donation-form/donate-to-change-lives-31676">Give today</a><a class="btn ghost" href="#impact">See our work</a></div>
     <div class="facts"><div><b>Austin, Texas</b>Where we serve</div><div><b>3 priorities</b>Education, families, food</div><div><b>501(c)(3)</b>EIN 43-3009474</div></div>
   </div>
   <figure class="photo" style="margin:0"><img src="hangar-stage.jpg" alt="Jake Crowley speaking to guests at HANGAR in Austin"><figcaption>HANGAR, Austin, July 2026</figcaption></figure>
@@ -125,17 +127,42 @@ html{scroll-padding-top:76px;scroll-behavior:smooth}
 
 <style>
 .prog{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:26px}
-.prog .card h3{margin-bottom:.3em}.tag{display:inline-block;font-size:13px;color:var(--goldink);font-weight:600;margin-bottom:8px}
+.prog .card h3{margin-bottom:.3em}.pd{margin-top:14px;padding-top:12px;border-top:1px solid var(--line);grid-template-columns:8.5em 1fr;font-size:15px}.pd dd{font-weight:500}.tag{display:inline-block;font-size:13px;color:var(--goldink);font-weight:600;margin-bottom:8px}
 @media(max-width:720px){.prog{grid-template-columns:1fr}}
 </style>
 <section class="band" id="programs" style="background:var(--ivory)"><div class="in">
   <h2>Programs</h2>
+  <p>Details are added here as dates and partners are confirmed.</p>
   <div class="prog">
-    <div class="card"><span class="tag">Launching 2027</span><h3>Opening Doors</h3><p>A seminar series with Austin-area high schools on career pathways, practical financial literacy, and leadership and communication.</p></div>
-    <div class="card"><span class="tag">Launching 2027</span><h3>In the Room</h3><p>Small-group conversations where students sit with working professionals and ask what they really want to know.</p></div>
-    <div class="card"><span class="tag">In development</span><h3>The Circle</h3><p>A welcome to Austin for newcomers and working families: the people, places and skills to plug in fast.</p></div>
-    <div class="card"><span class="tag">In development</span><h3>Food redistribution</h3><p>Partnering with Austin restaurants and the food bank network to get surplus food where it does the most good.</p></div>
+    <div class="card"><span class="tag">Launching 2027</span><h3>Opening Doors</h3><p>A half-day seminar with Austin-area high schools on career pathways, practical financial literacy, and leadership and communication.</p>
+      <dl class="pd"><dt>Who</dt><dd>High school students, with their teachers and counselors</dd><dt>When</dt><dd>2027; pilot dates to be announced</dd><dt>How to take part</dt><dd>Schools share interest with us; professionals can sign up to speak</dd></dl></div>
+    <div class="card"><span class="tag">Launching 2027</span><h3>In the Room</h3><p>Small-group conversations where students sit with working professionals and ask what they really want to know.</p>
+      <dl class="pd"><dt>Who</dt><dd>Students who took part in Opening Doors, and volunteer professionals</dd><dt>When</dt><dd>2027, following each Opening Doors seminar</dd><dt>How to take part</dt><dd>Students register interest through their school; professionals sign up as volunteers</dd></dl></div>
+    <div class="card"><span class="tag">In development</span><h3>The Circle</h3><p>A welcome to Austin for newcomers and working families: the people, places and skills to plug in fast.</p>
+      <dl class="pd"><dt>Who</dt><dd>People new to Austin and working families</dd><dt>When</dt><dd>To be announced</dd><dt>How to take part</dt><dd>Sign up to hear first when it opens</dd></dl></div>
+    <div class="card"><span class="tag">In development</span><h3>Food redistribution</h3><p>Moving surplus food from Austin restaurants to the families and shelters who need it.</p>
+      <dl class="pd"><dt>Who</dt><dd>Austin families, with restaurant and community partners</dd><dt>When</dt><dd>To be announced</dd><dt>How to take part</dt><dd>Restaurants and drivers can share interest with us</dd></dl></div>
   </div>
+  <p style="margin-top:18px"><a class="btn ghost" href="#volunteer">Sign up for a program or to help</a></p>
+</div></section>
+
+<style>
+.imp{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:26px}
+.imp .card .date{font-size:13px;color:var(--goldink);font-weight:600}
+.imp dl{margin-top:12px;grid-template-columns:8.5em 1fr;font-size:15px}.imp dd{font-weight:500}
+@media(max-width:760px){.imp{grid-template-columns:1fr}}
+@media(max-width:560px){.imp dl,.pd{grid-template-columns:1fr;gap:2px}.imp dt,.pd dt{margin-top:8px}}
+</style>
+<section class="band" id="impact"><div class="in">
+  <h2>Our impact</h2>
+  <p>Each story shows the partner, what we did together and when. Outcomes are added once the partner has confirmed them.</p>
+  <div class="imp">
+    <div class="card"><span class="date">August 27, 2026, Austin</span><h3>Center for Child Protection at BUILDING CAPACITY</h3>
+      <dl><dt>Our support</dt><dd>Cristy Sim brought the Center for Child Protection to BUILDING CAPACITY, where it was the event's nonprofit partner and beneficiary.</dd><dt>Partner's need</dt><dd>To be shared with the partner's confirmation</dd><dt>Outcome</dt><dd>To be shared with the partner's confirmation</dd></dl></div>
+    <div class="card"><span class="date">July 18, 2026, Austin</span><h3>Safe Families for Children at HANGAR</h3>
+      <dl><dt>Our support</dt><dd>Safe Families for Children was the named charitable partner for HANGAR, recognized at the event and afterward.</dd><dt>Partner's need</dt><dd>To be shared with the partner's confirmation</dd><dt>Outcome</dt><dd>To be shared with the partner's confirmation</dd></dl></div>
+  </div>
+  <p style="margin-top:18px"><a class="btn ghost" href="#work">Watch the event videos</a></p>
 </div></section>
 
 <style>
@@ -163,8 +190,8 @@ html{scroll-padding-top:76px;scroll-behavior:smooth}
 <section class="band join" id="involved"><div class="in">
   <h2>Get involved</h2>
   <div class="three">
-    <div class="jc"><h3>Donate</h3><p>Give once or monthly. Gifts are tax-deductible as allowed by law, and donor-advised fund grants are welcome.</p><a class="btn gold" href="https://www.zeffy.com/en-US/donation-form/donate-to-change-lives-31676">Give today</a></div>
-    <div class="jc"><h3>Volunteer</h3><p>Mentor a student, help with food delivery, or support an event. We'll match you to a role within 48 hours.</p><a class="btn ghost" href="#volunteer">Sign up to volunteer</a></div>
+    <div class="jc"><h3>Donate</h3><p>Give once or monthly through our secure Zeffy form. You receive an email receipt for your records, and gifts are tax-deductible as allowed by law. Donor-advised fund grants are welcome too.</p><a class="btn gold" href="https://www.zeffy.com/en-US/donation-form/donate-to-change-lives-31676">Give today</a></div>
+    <div class="jc"><h3>Volunteer</h3><p>Send the short form, hear from us within 48 hours, then we match you to a role and share the next date. Mentoring, events and food delivery.</p><a class="btn ghost" href="#volunteer">Sign up to volunteer</a></div>
     <div class="jc"><h3>Partner with us</h3><p>Host a session, sponsor an event, or bring your team. Businesses and foundations get a clear, specific way to help.</p><a class="btn ghost" href="#partner">Become a partner</a></div>
   </div>
 </div></section>
@@ -174,9 +201,16 @@ html{scroll-padding-top:76px;scroll-behavior:smooth}
 dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:8px 18px}dt{color:var(--soft)}dd{margin:0;font-weight:600}
 @media(max-width:720px){.daf{grid-template-columns:1fr}}
 </style>
-<section class="band" style="background:var(--ivory)"><div class="in daf">
-  <div><h2>Give through your donor-advised fund</h2><p>Recommend a grant from Fidelity Charitable, DAFgiving360, Vanguard Charitable or any DAF sponsor using the details here.</p></div>
-  <dl><dt>Legal name</dt><dd>Crowley Impact Foundation</dd><dt>EIN</dt><dd>43-3009474</dd><dt>Status</dt><dd>501(c)(3) nonprofit</dd><dt>Questions</dt><dd>crowleysimfoundation@gmail.com</dd></dl>
+<section class="band" id="transparency" style="background:var(--ivory)"><div class="in">
+  <h2>Transparency</h2>
+  <p>Crowley Capital covers the Foundation's core operating costs, so donations go to programs in the community.</p>
+  <div class="daf" style="margin-top:22px">
+    <div><h3>Our details</h3><dl><dt>Legal name</dt><dd>Crowley Impact Foundation</dd><dt>EIN</dt><dd>43-3009474</dd><dt>Status</dt><dd>501(c)(3) nonprofit</dd><dt>Verify</dt><dd><a href="https://apps.irs.gov/app/eos/">IRS Tax Exempt Organization Search</a></dd><dt>Contact</dt><dd>crowleysimfoundation@gmail.com</dd></dl></div>
+    <div><h3>Documents and updates</h3><dl><dt>IRS letter</dt><dd>Available on request</dd><dt>Form 990</dt><dd>Posted here once our first annual return is filed</dd><dt>Annual update</dt><dd>First update in 2027</dd></dl>
+      <p style="margin-top:14px">Request any document at crowleysimfoundation@gmail.com.</p></div>
+  </div>
+  <h3 style="margin-top:34px">Give through your donor-advised fund</h3>
+  <p>Recommend a grant from Fidelity Charitable, DAFgiving360, Vanguard Charitable or any DAF sponsor using the legal name and EIN above.</p>
 </div></section>
 
 <style>
@@ -223,20 +257,27 @@ fieldset{border:1px solid var(--line);border-radius:12px;padding:12px 14px;margi
       <p>Prefer email? Write to us at <b>crowleysimfoundation@gmail.com</b>.</p>
     </div>
     <div>
-      <form class="jf" id="jf">
-        <label>I'm signing up as<select id="f-type" name="type"><option>Volunteer</option><option>Partner</option></select></label>
-        <div class="two"><label>Full name<input name="name" required autocomplete="name"></label><label>Email<input name="email" type="email" required autocomplete="email"></label></div>
-        <div class="two"><label>Phone<input name="phone" type="tel" autocomplete="tel"></label><label>Company or organization<input name="org" autocomplete="organization"></label></div>
+      <form class="jf" id="jf" action="https://formsubmit.co/crowleysimfoundation@gmail.com" method="POST">
+        <input type="hidden" name="_subject" id="f-subj" value="New sign-up from the Foundation website">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_next" value="https://foundation.crowley-capital.com/#thanks">
+        <input type="hidden" name="Interests" id="f-int">
+        <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+        <label>I'm signing up as<select id="f-type" name="Signing up as"><option>Volunteer</option><option>Partner</option></select></label>
+        <div class="two"><label>Full name<input name="Name" required autocomplete="name"></label><label>Email<input name="email" type="email" required autocomplete="email"></label></div>
+        <div class="two"><label>Phone<input name="Phone" type="tel" autocomplete="tel"></label><label>Company or organization<input name="Organization" autocomplete="organization"></label></div>
         <fieldset><legend>Interested in</legend><div class="roles">
-          <label class="chk"><input type="checkbox" name="role" value="Mentoring">Mentoring</label>
-          <label class="chk"><input type="checkbox" name="role" value="Food distribution">Food distribution</label>
-          <label class="chk"><input type="checkbox" name="role" value="Events">Events</label>
-          <label class="chk"><input type="checkbox" name="role" value="Speaking or teaching">Speaking or teaching</label>
-          <label class="chk"><input type="checkbox" name="role" value="Corporate partnership">Corporate partnership</label>
-          <label class="chk"><input type="checkbox" name="role" value="Sponsorship">Sponsorship</label>
+          <label class="chk"><input type="checkbox" data-role="1" value="Mentoring">Mentoring</label>
+          <label class="chk"><input type="checkbox" data-role="1" value="Food distribution">Food distribution</label>
+          <label class="chk"><input type="checkbox" data-role="1" value="Events">Events</label>
+          <label class="chk"><input type="checkbox" data-role="1" value="Speaking or teaching">Speaking or teaching</label>
+          <label class="chk"><input type="checkbox" data-role="1" value="Corporate partnership">Corporate partnership</label>
+          <label class="chk"><input type="checkbox" data-role="1" value="Sponsorship">Sponsorship</label>
         </div></fieldset>
-        <label>Availability<input name="avail" placeholder="For example, weekday evenings"></label>
-        <label>Message<textarea name="note" placeholder="Anything you'd like us to know"></textarea></label>
+        <label>Availability<input name="Availability" placeholder="For example, weekday evenings"></label>
+        <label>Message<textarea name="Message" placeholder="Anything you'd like us to know"></textarea></label>
+        <p class="note" style="margin:0">Privacy: we use your details only to reply and coordinate volunteering or partnership. We never sell or share them. Your sign-up is delivered to our inbox through our form provider, FormSubmit.</p>
         <button class="btn gold" type="submit" style="cursor:pointer;font:600 16px Inter,sans-serif">Send my sign-up</button>
       </form>
       <div class="jout" id="jok" hidden><h3>Thank you. We have your sign-up.</h3><p>A member of our team will be in touch within 48 hours. Watch for an email from crowleysimfoundation@gmail.com.</p><p><a href="#top">Back to home</a></p></div>
@@ -261,7 +302,7 @@ footer h4{color:#FFF;margin:0 0 8px;font-size:15px}footer a{display:block;text-d
 <footer class="band" id="contact"><div class="in">
   <div><a class="brand" href="#top" style="color:#F5F0E6"><img src="seal.webp" alt="" style="width:44px;height:44px"><span>Crowley Impact Foundation</span></a><p style="margin-top:12px">Austin, Texas<br>crowleysimfoundation@gmail.com</p></div>
   <div><h4>Take action</h4><a href="https://www.zeffy.com/en-US/donation-form/donate-to-change-lives-31676">Donate</a><a href="#volunteer">Volunteer</a><a href="#partner">Partner with us</a><a href="#volunteer">Write to us</a></div>
-  <div><h4>Explore</h4><a href="#about">About</a><a href="#work">Our work</a><a href="#programs">Programs</a><a href="#partners">Partners</a></div>
+  <div><h4>Explore</h4><a href="#about">About</a><a href="#impact">Our impact</a><a href="#programs">Programs</a><a href="#partners">Partners</a><a href="#transparency">Transparency</a></div>
 </div><div class="in fine">Crowley Impact Foundation is a 501(c)(3) nonprofit organization, EIN 43-3009474. © 2026 Crowley Impact Foundation.</div></footer>
 
 <script>
@@ -277,20 +318,14 @@ if(!VIDEOS.length)document.getElementById('vidnote').textContent='Video placehol
 const ps=PARTNERS.length?PARTNERS:[1,2,3,4].map(()=>({name:'Partner'}));
 document.getElementById('logos').innerHTML=ps.map(p=>p.url?`<a class="logo" href="${esc(p.url)}">${esc(p.name)}</a>`:`<div class="logo">${esc(p.name)}<small>${esc(p.sub||'')}</small></div>`).join('');
 const home=document.getElementById('home'),join=document.getElementById('join');
-const route=()=>{const h=location.hash.slice(1);const on=h==='volunteer'||h==='partner';home.hidden=on;join.hidden=!on;if(on){document.getElementById('f-type').value=h==='partner'?'Partner':'Volunteer';scrollTo(0,0)}};
+const route=()=>{const h=location.hash.slice(1);const on=h==='volunteer'||h==='partner'||h==='thanks';home.hidden=on;join.hidden=!on;if(on){const t=h==='thanks';f.hidden=t;document.getElementById('jok').hidden=!t;if(!t)document.getElementById('f-type').value=h==='partner'?'Partner':'Volunteer';scrollTo(0,0)}};
 addEventListener('hashchange',route);route();
 const TO='crowleysimfoundation@gmail.com',f=document.getElementById('jf'),out=document.getElementById('jout');
 let msg='',sub='';
-f.addEventListener('submit',e=>{e.preventDefault();const d=new FormData(f);const roles=d.getAll('role').join(', ')||'Not specified';
-sub=`${d.get('type')} sign-up: ${d.get('name')}`;
-msg=`Name: ${d.get('name')}\nEmail: ${d.get('email')}\nPhone: ${d.get('phone')||'-'}\nOrganization: ${d.get('org')||'-'}\nSigning up as: ${d.get('type')}\nInterests: ${roles}\nAvailability: ${d.get('avail')||'-'}\n\n${d.get('note')||''}`;
-document.getElementById('jmail').href=`mailto:${TO}?subject=${encodeURIComponent(sub)}&body=${encodeURIComponent(msg)}`;
-document.getElementById('jtext').textContent=msg;
-const btn=f.querySelector('button[type=submit]');btn.disabled=true;btn.textContent='Sending...';
-fetch('https://formsubmit.co/ajax/'+TO,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({_subject:sub,_template:'table',_captcha:'false','Signing up as':d.get('type'),Name:d.get('name'),email:d.get('email'),Phone:d.get('phone')||'-',Organization:d.get('org')||'-',Interests:roles,Availability:d.get('avail')||'-',Message:d.get('note')||'-'})})
-.then(r=>r.json()).then(j=>{if(String(j.success)!=='true')throw 0;f.hidden=true;document.getElementById('jok').hidden=false;document.getElementById('jok').scrollIntoView({behavior:'smooth',block:'start'})})
-.catch(()=>{out.hidden=false;out.scrollIntoView({behavior:'smooth',block:'start'})})
-.finally(()=>{btn.disabled=false;btn.textContent='Send my sign-up'})});
+f.addEventListener('submit',()=>{const roles=[...f.querySelectorAll('[data-role]:checked')].map(c=>c.value).join(', ')||'Not specified';
+document.getElementById('f-int').value=roles;
+document.getElementById('f-subj').value=`${document.getElementById('f-type').value} sign-up: ${f.querySelector('[name=Name]').value}`;
+const b=f.querySelector('button[type=submit]');b.textContent='Sending...'});
 document.getElementById('jcopy').addEventListener('click',async e=>{try{await navigator.clipboard.writeText(`To: ${TO}\nSubject: ${sub}\n\n${msg}`);e.target.textContent='Copied'}catch(_){e.target.textContent='Select the text below to copy'}});
 if(!PARTNERS.length)document.getElementById('partnote').textContent='Partner placeholders: confirmed partner foundations go here.';
 }
